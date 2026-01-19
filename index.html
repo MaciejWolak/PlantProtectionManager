@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ewidencja Zabiegów Ochrony Roślin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="flex flex-col min-h-screen">
+    <div id="app" class="flex flex-col flex-grow">
+      <main-layout-component></main-layout-component>
+    </div>
+    <!-- Import Services -->
+    <script src="services/productService.js"></script>
+    <script src="services/locationService.js"></script>
+    <script src="services/plantService.js"></script>
+    <script src="services/applicationTypeService.js"></script>
+    <script src="services/reasonService.js"></script>
+    <script src="services/tableService.js"></script>
+    <!-- Import Components -->
+    <script src="components/header/NavComponent.js"></script>
+    <script src="components/footer/FooterComponent.js"></script>
+    <script src="components/sections/TableComponent.js"></script>
+    <script src="components/sections/ProductsComponent.js"></script>
+    <script src="components/sections/LocationsComponent.js"></script>
+    <script src="components/sections/PlantsComponent.js"></script>
+    <script src="components/sections/ApplicationTypesComponent.js"></script>
+    <script src="components/sections/ReasonsComponent.js"></script>
+    <script src="layouts/MainLayoutComponent.js"></script>
+    <!-- Main App -->
+    <script src="main.js"></script>
+  </body>
+</html>
